@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>敏捷思維研討會報名表</title>
+    <!-- 載入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* 核心風格：活潑、生動、充滿活力的漸層動畫背景 */
+        html, body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* 自定義動畫漸層背景 (模擬 CANVAS 般的動態視覺) */
+        .vibrant-gradient {
+            background: linear-gradient(-45deg, #FF6F61, #FFD166, #4ECDC4, #1B9AAA, #A16BFE);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 隱藏原生捲軸，但允許捲動 */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+        .scroll-container {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</head>
+<body class="vibrant-gradient min-h-screen p-4 sm:p-8 scroll-container">
+
+    <div class="max-w-4xl mx-auto backdrop-blur-xl bg-white/90 rounded-3xl shadow-2xl p-6 md:p-10 transform hover:shadow-3xl transition duration-500 ease-in-out">
+        
+        <!-- 標題區塊 -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-indigo-600 mb-2 leading-tight">
+                敏捷思維導入教學行政
+            </h1>
+            <h2 class="text-xl sm:text-2xl text-gray-700 font-semibold italic">
+                Hello World 2025 開發者大會心得分享暨實務研討會
+            </h2>
+            <div class="mt-4 inline-block px-4 py-1 bg-indigo-500 text-white text-sm font-bold rounded-full shadow-lg transform rotate-[-2deg] hover:rotate-[2deg] transition duration-300">
+                立即報名！提升團隊效率與應變能力！
+            </div>
+        </header>
+
+        <!-- 活動資訊與議程 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+            
+            <!-- 活動資訊 -->
+            <section class="bg-indigo-50 p-6 rounded-2xl shadow-lg border-l-4 border-indigo-600">
+                <h3 class="text-2xl font-bold text-indigo-700 mb-4 flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    活動資訊
+                </h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li><span class="font-semibold text-indigo-600">目的：</span> 分享「敏捷開發 (Agile)」核心精神，探討其在教學行政、專案管理中的應用。</li>
+                    <li><span class="font-semibold text-indigo-600">日期：</span> 2025 年 11 月 30 日 (日)</li>
+                    <li><span class="font-semibold text-indigo-600">時間：</span> 14:00 - 17:00 (共 3 小時)</li>
+                    <li><span class="font-semibold text-indigo-600">地點：</span> 第五醫療大樓5F552會議室</li>
+                </ul>
+            </section>
+
+            <!-- 活動議程 -->
+            <section class="bg-yellow-50 p-6 rounded-2xl shadow-lg border-l-4 border-yellow-600">
+                <h3 class="text-2xl font-bold text-yellow-700 mb-4 flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v16l-12 3zm0 0l-4-2.4V7.6l4-2.4m-4 11.2V7.6m8-2.8V19.4m0-11.8l4-2.4v11.2l-4 2.4"></path></svg>
+                    活動議程
+                </h3>
+                <ol class="space-y-3 text-sm text-gray-700">
+                    <li class="p-2 bg-yellow-100 rounded-lg"><span class="font-bold text-yellow-600">14:00 - 14:15：</span> 報到與暖身 (Check-in) 領取名牌、享用茶點，並透過簡單的破冰遊戲認識跨部門夥伴。</li>
+                    <li class="p-2"><span class="font-bold text-yellow-600">14:15 - 15:00：</span> Session 1: 擁抱變化的勇氣 從 Hello World 2025 開發者大會看見趨勢。什麼是 Agile？為什麼原本用於軟體開發的思維，能解決行政工作的痛點？</li>
+                    <li class="p-2 bg-yellow-100 rounded-lg"><span class="font-bold text-yellow-600">15:00 - 15:10：</span> 中場休息 (Break) 大腦充電與自由交流時間。</li>
+                    <li class="p-2"><span class="font-bold text-yellow-600">15:10 - 16:00：</span> Session 2: 行政實務應用案例 不再被 Deadline 追著跑！分享如何利用「視覺化看板 (Kanban)」與「迭代 (Iteration)」來優化 QCC 專案與 OSCE 考試籌備流程。</li>
+                    <li class="p-2 bg-yellow-100 rounded-lg"><span class="font-bold text-yellow-600">16:00 - 16:40：</span> Workshop: 敏捷實戰演練 分組工作坊：針對...</li>
+                    <li class="p-2"><span class="font-bold text-yellow-600">16:40 - 17:00：</span> 總結與問答 (Q&A)</li>
+                </ol>
+            </section>
+        </div>
+
+        <!-- 報名表單區塊 -->
+        <section>
+            <h3 class="text-3xl font-extrabold text-center text-gray-800 mb-6 border-b-2 border-pink-400 pb-2">
+                立即填寫報名表
+            </h3>
+
+            <!-- Apps Script Web App URL 已更新 -->
+            <form id="registrationForm" method="POST" action="https://script.google.com/macros/s/AKfycbxftk3lgmbsfc4kQXFnZTIibx5aEWLebdpG_HxuJ0byZ74HdpisJXrKlDJT2ZIS6rUK/exec" class="space-y-6">
+                
+                <!-- 基本資料 -->
+                <fieldset class="p-5 border border-gray-200 rounded-xl shadow-inner bg-white">
+                    <legend class="text-xl font-bold text-indigo-600 px-3">基本資料</legend>
+                    
+                    <!-- 姓名 -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">姓名 <span class="text-red-500">*</span></label>
+                        <input type="text" id="name" name="name" required class="w-full p-3 border-2 border-gray-300 rounded-xl focus:ring-pink-500 focus:border-pink-500 transition duration-300 shadow-sm hover:border-pink-400">
+                    </div>
+
+                    <!-- 電子郵件 (Email) -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">電子郵件 (Email) <span class="text-red-500">*</span></label>
+                        <input type="email" id="email" name="email" required class="w-full p-3 border-2 border-gray-300 rounded-xl focus:ring-pink-500 focus:border-pink-500 transition duration-300 shadow-sm hover:border-pink-400">
+                    </div>
+
+                    <!-- 單位 -->
+                    <div>
+                        <label for="unit" class="block text-sm font-medium text-gray-700 mb-1">單位 <span class="text-red-500">*</span></label>
+                        <input type="text" id="unit" name="unit" required class="w-full p-3 border-2 border-gray-300 rounded-xl focus:ring-pink-500 focus:border-pink-500 transition duration-300 shadow-sm hover:border-pink-400">
+                    </div>
+
+                    <!-- 職稱 (必選) -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">職稱 (必填) <span class="text-red-500">*</span></label>
+                        <div class="mt-1 grid grid-cols-2 sm:grid-cols-5 gap-3">
+                            <!-- 職稱選項 -->
+                            <label class="flex items-center p-3 rounded-xl cursor-pointer transition duration-300 bg-gray-50 hover:bg-pink-100 has-[:checked]:bg-pink-200 has-[:checked]:ring-2 has-[:checked]:ring-pink-500">
+                                <input type="radio" name="title" value="醫師" required class="form-radio h-4 w-4 text-pink-600 ring-0 focus:ring-0">
+                                <span class="ml-2 text-sm font-medium text-gray-700">醫師</span>
+                            </label>
+                            <label class="flex items-center p-3 rounded-xl cursor-pointer transition duration-300 bg-gray-50 hover:bg-pink-100 has-[:checked]:bg-pink-200 has-[:checked]:ring-2 has-[:checked]:ring-pink-500">
+                                <input type="radio" name="title" value="護理師" required class="form-radio h-4 w-4 text-pink-600 ring-0 focus:ring-0">
+                                <span class="ml-2 text-sm font-medium text-gray-700">護理師</span>
+                            </label>
+                            <label class="flex items-center p-3 rounded-xl cursor-pointer transition duration-300 bg-gray-50 hover:bg-pink-100 has-[:checked]:bg-pink-200 has-[:checked]:ring-2 has-[:checked]:ring-pink-500">
+                                <input type="radio" name="title" value="醫事人員" required class="form-radio h-4 w-4 text-pink-600 ring-0 focus:ring-0">
+                                <span class="ml-2 text-sm font-medium text-gray-700">醫事人員</span>
+                            </label>
+                            <label class="flex items-center p-3 rounded-xl cursor-pointer transition duration-300 bg-gray-50 hover:bg-pink-100 has-[:checked]:bg-pink-200 has-[:checked]:ring-2 has-[:checked]:ring-pink-500">
+                                <input type="radio" name="title" value="行政人員" required class="form-radio h-4 w-4 text-pink-600 ring-0 focus:ring-0">
+                                <span class="ml-2 text-sm font-medium text-gray-700">行政人員</span>
+                            </label>
+                            <label class="flex items-center p-3 rounded-xl cursor-pointer transition duration-300 bg-gray-50 hover:bg-pink-100 has-[:checked]:bg-pink-200 has-[:checked]:ring-2 has-[:checked]:ring-pink-500">
+                                <input type="radio" name="title" value="其他" required class="form-radio h-4 w-4 text-pink-600 ring-0 focus:ring-0">
+                                <span class="ml-2 text-sm font-medium text-gray-700">其他</span>
+                            </label>
+                        </div>
+                    </div>
+                </fieldset>
+                
+                <!-- 額外資訊與提問 -->
+                <fieldset class="p-5 border border-gray-200 rounded-xl shadow-inner bg-white">
+                    <legend class="text-xl font-bold text-indigo-600 px-3">餐飲與提問</legend>
+                    
+                    <!-- 是否需要茶水點心？ -->
+                    <div class="mb-4">
+                        <!-- 注意：checkbox 的 value 會被送到 Apps Script -->
+                        <label for="refreshments" class="flex items-center cursor-pointer p-3 rounded-xl bg-gray-50 hover:bg-indigo-100 transition duration-300">
+                            <input type="checkbox" id="refreshments" name="refreshments" value="Yes" class="form-checkbox h-5 w-5 text-indigo-600 rounded-md focus:ring-0">
+                            <span class="ml-3 text-sm font-medium text-gray-700">是否需要茶水點心？ (點選即表示需要)</span>
+                        </label>
+                    </div>
+
+                    <!-- 會前提問 -->
+                    <div>
+                        <label for="preQuestions" class="block text-sm font-medium text-gray-700 mb-1">
+                            會前提問：您目前在行政工作上遇到的困難？或最想了解關於「敏捷」的哪個部分？
+                        </label>
+                        <textarea id="preQuestions" name="preQuestions" rows="4" class="w-full p-3 border-2 border-gray-300 rounded-xl focus:ring-pink-500 focus:border-pink-500 transition duration-300 shadow-sm hover:border-pink-400" placeholder="請在此填寫您的問題或痛點，讓我們為您量身打造更精采的內容！"></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- 提交按鈕 -->
+                <div class="text-center pt-4">
+                    <!-- 使用 JavaScript 進行異步提交 -->
+                    <button type="submit" onclick="handleFormSubmit(event)" class="w-full sm:w-auto px-10 py-4 text-xl font-bold text-white rounded-full bg-gradient-to-r from-pink-500 to-red-500 shadow-lg hover:shadow-xl transform hover:scale-[1.02] transition duration-300 ease-out active:scale-[0.98] focus:outline-none focus:ring-4 focus:ring-pink-300">
+                        確認送出報名表
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- 腳註/主辦單位資訊 -->
+        <footer class="mt-12 pt-6 border-t border-gray-200 text-center text-sm text-gray-500">
+            <p>主辦單位：<span class="text-gray-700 font-semibold">奇美醫院教學部</span></p>
+            <p>聯絡人：盧英云 (分機57425)</p>
+            <p class="mt-2 text-xs">本報名資料僅供本次研討會聯繫與餐點統計使用，請放心填寫。</p>
+        </footer>
+    </div>
+    
+    <!-- 成功的訊息視窗 (取代 alert) -->
+    <div id="successModal" class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden flex items-center justify-center p-4 z-50 transition-opacity duration-300" onclick="closeModal()">
+        <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl transform scale-100 transition-transform duration-300" onclick="event.stopPropagation()">
+            <div id="modalIcon" class="text-6xl mb-4"></div>
+            <h4 id="modalTitle" class="text-2xl font-bold mb-2"></h4>
+            <p id="modalMessage" class="text-gray-700 mb-6"></p>
+            <button onclick="closeModal()" class="px-6 py-2 bg-indigo-500 text-white font-semibold rounded-full hover:bg-indigo-600 transition duration-200 shadow-md">
+                確定
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript 處理表單提交 -->
+    <script>
+        const modal = document.getElementById('successModal');
+        const modalIcon = document.getElementById('modalIcon');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalMessage = document.getElementById('modalMessage');
+
+        /**
+         * 顯示自定義的 Modal 視窗 (取代 alert/confirm)
+         * @param {string} icon - Emoji 圖示
+         * @param {string} title - 標題
+         * @param {string} message - 訊息內容
+         * @param {boolean} isSuccess - 是否為成功訊息 (影響標題顏色)
+         */
+        function showModal(icon, title, message, isSuccess) {
+            modalIcon.textContent = icon;
+            modalTitle.textContent = title;
+            modalMessage.textContent = message;
+            // 根據成功與否調整顏色
+            modalTitle.className = isSuccess ? 'text-2xl font-bold mb-2 text-green-600' : 'text-2xl font-bold mb-2 text-red-600';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        /**
+         * 處理表單提交，將資料以 AJAX 方式送至 Apps Script Web App
+         */
+        async function handleFormSubmit(event) {
+            event.preventDefault(); // 阻止表單的預設提交行為
+            
+            const form = event.target.closest('form');
+            const actionUrl = form.action;
+
+            const formData = new FormData(form);
+            
+            // 處理 checkbox：如果未勾選，則將 refreshments 設為 'No'，否則 Apps Script 會收不到該欄位
+            if (!formData.has('refreshments')) {
+                formData.set('refreshments', 'No');
+            } else {
+                 // 如果有勾選，確保值是 'Yes'，以便 Apps Script 寫入 Sheets
+                formData.set('refreshments', 'Yes'); 
+            }
+            
+            // 準備提交的資料 (Apps Script 接收 application/x-www-form-urlencoded 格式)
+            const urlEncodedData = new URLSearchParams(formData).toString();
+
+            // 顯示載入中訊息
+            showModal('⌛', '提交中...', '正在將您的資料寫入 Google Sheets，請稍候。', false);
+            
+            try {
+                // 執行 fetch 異步提交
+                const response = await fetch(actionUrl, {
+                    method: 'POST',
+                    mode: 'cors', 
+                    cache: 'no-cache',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded'
+                    },
+                    body: urlEncodedData
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP 錯誤! 狀態碼: ${response.status}`);
+                }
+
+                // Apps Script 返回的是 JSON 字串，需要解析
+                const responseText = await response.text();
+                let result;
+                try {
+                    result = JSON.parse(responseText);
+                } catch (e) {
+                    // 如果 Apps Script 返回非 JSON 格式的錯誤 (常見於部署權限問題)
+                    throw new Error("Apps Script 返回格式錯誤，請檢查您的 Apps Script 部署與權限設定。原始響應:\n" + responseText);
+                }
+
+                if (result.result === "success") {
+                    showModal('🎉', '報名成功！', '感謝您的報名，資料已成功送入 Google Sheets！', true);
+                    form.reset(); // 提交成功後清空表單
+                } else {
+                    console.error("Apps Script 錯誤:", result.message);
+                    showModal('❌', '報名失敗', 'Apps Script 處理錯誤：' + result.message, false);
+                }
+
+            } catch (error) {
+                console.error("提交錯誤:", error);
+                showModal('🚨', '網路或系統錯誤', '無法連線到伺服器或發生系統錯誤。詳情請見控制台(Console)。', false);
+            }
+        }
+    </script>
+</body>
+</html>
